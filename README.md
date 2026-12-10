@@ -1,1 +1,1 @@
-# -VDKT-MI
+# VDKT-MI
